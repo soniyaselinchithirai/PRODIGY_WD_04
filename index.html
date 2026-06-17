@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Soniya Selin Chithirai - AIML Student, Web Developer, and UI/UX Designer Portfolio. Discover projects, skills, achievements, and professional journey.">
+  <title>Soniya Selin Chithirai | Portfolio</title>
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+  <!-- FontAwesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+  <!-- ==========================================================================
+       PAGE LOADING ANIMATION
+       ========================================================================== -->
+  <div id="preloader">
+    <div class="loader-content">
+      <div class="spinner"></div>
+      <div class="loader-text">SONIYA.</div>
+    </div>
+  </div>
+
+  <!-- SVG Radial Progress Gradients -->
+  <svg style="width:0;height:0;position:absolute;" aria-hidden="true" focusable="false">
+    <linearGradient id="skill-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#8B5CF6" />
+    </linearGradient>
+  </svg>
+
+  <!-- ==========================================================================
+       STICKY NAV BAR
+       ========================================================================== -->
+  <header id="header">
+    <div class="container navbar">
+      <a href="#hero" class="nav-logo">Soniya.</a>
+
+      <div class="nav-links-wrapper" id="nav-links">
+        <ul class="nav-menu">
+          <li><a href="#hero" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+
+        <!-- Theme Toggle Switch -->
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark/light mode">
+          <i class="fa-solid fa-moon"></i>
+          <i class="fa-solid fa-sun"></i>
+        </button>
+      </div>
+
+      <!-- Hamburger Menu for Mobile -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+       1. HERO SECTION
+       ========================================================================== -->
+  <section id="hero">
+    <div class="bg-decorations">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+
+    <div class="container hero-grid">
+      <div class="hero-content reveal-left">
+        <span class="hero-welcome">Hello, Welcome to my space!</span>
+        <h1 class="hero-name">Soniya Selin Chithirai</h1>
+        <div class="hero-roles">
+          <span>I'm a </span>
+          <span class="typed-text" id="typed"></span>
+          <span class="cursor">&nbsp;</span>
+        </div>
+        <p class="hero-desc">
+          AIML student passionate about creating intelligent and visually engaging digital experiences. Combines machine
+          learning knowledge with UI/UX,graphic design and Web Development skills to build impactful, user-focused
+          solutions. Strong communicator and team player with a focus on problem-solving and innovation.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">View Projects <i class="fa-solid fa-arrow-right"></i></a>
+          <a href="SONIYA_SELIN_CHITHIRAI_Resume.pdf" download="SONIYA_SELIN_CHITHIRAI_Resume.pdf" class="btn btn-secondary">Download Resume <i class="fa-solid fa-download"></i></a>
+        </div>
+      </div>
+
+      <div class="hero-image-wrapper reveal-right">
+        <div class="image-glow"></div>
+        <div class="hero-blob">
+          <img src="soniya_profile.jpg" alt="Soniya Selin Chithirai Profile">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       2. ABOUT ME SECTION
+       ========================================================================== -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">Get to know me</span>
+        <h2 class="section-title">About Me</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text reveal-left">
+          <h3 class="about-intro-title">Creating the future of Tech & Design</h3>
+          <p>
+            I am a Bachelor of Technology student in AIML at Kamala Institute of Technology and Science (Expected
+            Graduation 2027, CGPA: 8.82). I'm highly passionate about creating intelligent and visually engaging digital
+            experiences.
+          </p>
+          <p>
+            Through virtual internships with Google and Juniper Networks, I've gained hands-on experience in Android
+            development, AI/ML model building, and network operations. I love combining my AI/ML knowledge with UI/UX
+            and graphic design to build impactful, user-focused solutions!
+          </p>
+          <p>
+            My goal is to continue refining my skills in frontend development and visual interfaces, blending
+            data-driven algorithms with clean design aesthetics to create software that is both smart and a joy to use.
+          </p>
+          <div style="margin-top: 2rem;">
+            <a href="#contact" class="btn btn-primary">Let's Connect <i class="fa-solid fa-paper-plane"></i></a>
+          </div>
+        </div>
+
+        <div class="about-extra reveal-right">
+          <!-- Education & Certificates Sub-section -->
+          <div>
+            <h4 class="sub-section-title"><i class="fa-solid fa-graduation-cap"></i> Education & Certificates</h4>
+            <div class="timeline">
+              <div class="timeline-item">
+                <span class="timeline-dot"></span>
+                <div class="timeline-header">
+                  <h5 class="timeline-title">B.Tech in AIML</h5>
+                  <div class="timeline-subtitle">Kamala Institute Of Technology and Science | 2023 - 2027</div>
+                </div>
+                <p class="timeline-desc">CGPA: 8.82</p>
+              </div>
+
+              <div class="timeline-item">
+                <span class="timeline-dot"></span>
+                <div class="timeline-header">
+                  <h5 class="timeline-title">Intermediate - MPC</h5>
+                  <div class="timeline-subtitle">SR Junior College | 2021 - 2023</div>
+                </div>
+                <p class="timeline-desc">Marks: 944</p>
+              </div>
+
+              <div class="timeline-item">
+                <span class="timeline-dot"></span>
+                <div class="timeline-header">
+                  <h5 class="timeline-title">Certifications</h5>
+                  <div class="timeline-subtitle">Coursera & Hackathons</div>
+                </div>
+                <p class="timeline-desc">Fundamentals of Graphic Designing, Trinity Hack-2K26, IEEEXTRM Hackathon.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Skills Sub-section -->
+          <div>
+            <h4 class="sub-section-title"><i class="fa-solid fa-laptop-code"></i> My Skills</h4>
+            <div class="about-skills-grid">
+              <span class="skill-pill">Python</span>
+              <span class="skill-pill">C</span>
+              <span class="skill-pill">HTML5</span>
+              <span class="skill-pill">CSS3</span>
+              <span class="skill-pill">JavaScript</span>
+              <span class="skill-pill">SQL</span>
+              <span class="skill-pill">MySQL</span>
+              <span class="skill-pill">Git</span>
+              <span class="skill-pill">GitHub</span>
+              <span class="skill-pill">VS Code</span>
+              <span class="skill-pill">Jupyter Notebook</span>
+              <span class="skill-pill">UI/UX Design</span>
+              <span class="skill-pill">Graphic Design</span>
+            </div>
+          </div>
+
+          <!-- Internships Sub-section -->
+          <div>
+            <h4 class="sub-section-title"><i class="fa-solid fa-briefcase"></i> Internships</h4>
+            <div class="timeline">
+              <div class="timeline-item">
+                <span class="timeline-dot"></span>
+                <div class="timeline-header">
+                  <h5 class="timeline-title">Google Android Developer Intern</h5>
+                  <div class="timeline-subtitle">Google | Virtual</div>
+                </div>
+                <p class="timeline-desc">Developed basic Android applications using Java/Kotlin and Android Studio.
+                  Learned UI design, app development concepts, and debugging.</p>
+              </div>
+
+              <div class="timeline-item">
+                <span class="timeline-dot"></span>
+                <div class="timeline-header">
+                  <h5 class="timeline-title">Juniper Networks Virtual Intern</h5>
+                  <div class="timeline-subtitle">Juniper Networks | Virtual</div>
+                </div>
+                <p class="timeline-desc">Learned basics of routing, switching, and network security through practical tasks and simulations.</p>
+              </div>
+
+              <div class="timeline-item">
+                <span class="timeline-dot"></span>
+                <div class="timeline-header">
+                  <h5 class="timeline-title">Google AI/ML Virtual Intern</h5>
+                  <div class="timeline-subtitle">Google | Virtual</div>
+                </div>
+                <p class="timeline-desc">Learned machine learning fundamentals, data preprocessing, and model evaluation using Python libraries.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- ==========================================================================
+       4. PROJECTS SHOWCASE
+       ========================================================================== -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">My Portfolio</span>
+        <h2 class="section-title">Featured Projects</h2>
+      </div>
+
+      <!-- Filter Controls -->
+      <div class="projects-filter reveal">
+        <button class="filter-btn active" data-filter="all">All Works</button>
+        <button class="filter-btn" data-filter="dev">Development</button>
+        <button class="filter-btn" data-filter="design">Logos & Posters</button>
+      </div>
+
+      <!-- Projects Grid -->
+      <div class="projects-grid reveal">
+        <!-- Project 1: Organic Connect -->
+        <div class="glass-card project-card" data-category="dev">
+          <div class="project-img-wrapper">
+            <img src="organic_connect.png" alt="Organic Connect Website">
+            <div class="project-overlay">
+              <a href="https://github.com/soniyaselinchithirai/chithiraisoniyaselin" target="_blank" class="overlay-link" aria-label="GitHub Repository"><i class="fa-brands fa-github"></i></a>
+              <a href="https://cssportfoli.netlify.app/" target="_blank" class="overlay-link" aria-label="Live Demo"><i class="fa-solid fa-link"></i></a>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">Organic Connect Website</h3>
+            <p class="project-desc">Developed a web platform connecting farmers directly with customers to promote
+              organic products without intermediaries. Designed a user-friendly interface to enable easy product
+              browsing.</p>
+            <div class="project-tags">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+            </div>
+            <div class="project-actions">
+              <a href="https://github.com/soniyaselinchithirai/chithiraisoniyaselin" target="_blank" class="project-btn"><i class="fa-brands fa-github"></i> GitHub</a>
+              <a href="https://cssportfoli.netlify.app/" target="_blank" class="project-btn"><i class="fa-solid fa-eye"></i> Live Demo</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: Vision Crop AI -->
+        <div class="glass-card project-card" data-category="dev">
+          <div class="project-img-wrapper">
+            <img src="vision_crop_ai.png" alt="Vision Crop AI">
+            <div class="project-overlay">
+              <a href="#" class="overlay-link" aria-label="GitHub Repository"><i class="fa-brands fa-github"></i></a>
+              <a href="#" class="overlay-link" aria-label="Live Demo"><i class="fa-solid fa-link"></i></a>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">Vision Crop AI</h3>
+            <p class="project-desc">Developed an AI-based system to detect crop diseases using image processing
+              techniques. Built and trained a machine learning model for accurate leaf disease prediction.</p>
+            <div class="project-tags">
+              <span>Python</span>
+              <span>Machine Learning</span>
+              <span>Jupyter</span>
+            </div>
+            <div class="project-actions">
+              <a href="#" class="project-btn"><i class="fa-brands fa-github"></i> GitHub</a>
+              <a href="#" class="project-btn"><i class="fa-solid fa-eye"></i> Details</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3: Fitness Challenges Leaderboard -->
+        <div class="glass-card project-card" data-category="dev">
+          <div class="project-img-wrapper">
+            <img src="fitness_leaderboard.png" alt="Fitness Challenges Leaderboard">
+            <div class="project-overlay">
+              <a href="https://github.com/soniyaselinchithirai/Fitness-Challenges-Leaderboard-App" target="_blank" class="overlay-link" aria-label="GitHub Repository"><i class="fa-brands fa-github"></i></a>
+              <a href="https://fitness-challenge-and-leaderboard-a-beige.vercel.app/" target="_blank" class="overlay-link" aria-label="Live Demo"><i class="fa-solid fa-link"></i></a>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">Fitness Challenges Leaderboard</h3>
+            <p class="project-desc">Developed an interactive fitness leaderboard tracking weekly activity challenges, point systems, and real-time rankings with glassmorphism components.</p>
+            <div class="project-tags">
+              <span>HTML5</span>
+              <span>CSS Grid</span>
+              <span>JavaScript</span>
+            </div>
+            <div class="project-actions">
+              <a href="https://github.com/soniyaselinchithirai/Fitness-Challenges-Leaderboard-App" target="_blank" class="project-btn"><i class="fa-brands fa-github"></i> GitHub</a>
+              <a href="https://fitness-challenge-and-leaderboard-a-beige.vercel.app/" target="_blank" class="project-btn"><i class="fa-solid fa-eye"></i> Live Demo</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4: Dream Journey -->
+        <div class="glass-card project-card" data-category="dev">
+          <div class="project-img-wrapper">
+            <div
+              style="background: linear-gradient(135deg, #10B981, #3B82F6); height:100%; display:flex; justify-content:center; align-items:center; color:#FFF; font-size:3rem;">
+              <i class="fa-solid fa-plane-departure"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="https://github.com/soniyaselinchithirai/PRODIGY_WD_01" target="_blank" class="overlay-link" aria-label="GitHub Repository"><i class="fa-brands fa-github"></i></a>
+              <a href="https://journeydream.netlify.app/" target="_blank" class="overlay-link" aria-label="Live Demo"><i class="fa-solid fa-link"></i></a>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">Dream Journey</h3>
+            <p class="project-desc">A premium responsive travel planning website designed with parallax scroll effects,
+              grid listings, filter bars, and interactive booking modal forms.</p>
+            <div class="project-tags">
+              <span>HTML5</span>
+              <span>CSS Flexbox</span>
+              <span>ScrollEffects</span>
+            </div>
+            <div class="project-actions">
+              <a href="https://github.com/soniyaselinchithirai/PRODIGY_WD_01" target="_blank" class="project-btn"><i class="fa-brands fa-github"></i> GitHub</a>
+              <a href="https://journeydream.netlify.app/" target="_blank" class="project-btn"><i class="fa-solid fa-eye"></i> Live Demo</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 5: TimeFlow -->
+        <div class="glass-card project-card" data-category="dev">
+          <div class="project-img-wrapper">
+            <div
+              style="background: linear-gradient(135deg, #EF4444, #F59E0B); height:100%; display:flex; justify-content:center; align-items:center; color:#FFF; font-size:3rem;">
+              <i class="fa-solid fa-stopwatch"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="https://github.com/soniyaselinchithirai/PRODIGY_WD_02" target="_blank" class="overlay-link" aria-label="GitHub Repository"><i class="fa-brands fa-github"></i></a>
+              <a href="https://timeflow01.netlify.app/" target="_blank" class="overlay-link" aria-label="Live Demo"><i class="fa-solid fa-link"></i></a>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">TimeFlow</h3>
+            <p class="project-desc">Highly accurate browser stopwatch with split-lap time tracking, lap statistics
+              graph, theme configurations, and data persistence using LocalStorage.</p>
+            <div class="project-tags">
+              <span>JavaScript</span>
+              <span>CSS variables</span>
+              <span>Web Storage</span>
+            </div>
+            <div class="project-actions">
+              <a href="https://github.com/soniyaselinchithirai/PRODIGY_WD_02" target="_blank" class="project-btn"><i class="fa-brands fa-github"></i> GitHub</a>
+              <a href="https://timeflow01.netlify.app/" target="_blank" class="project-btn"><i class="fa-solid fa-eye"></i> Live Demo</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 6: GridMaster -->
+        <div class="glass-card project-card" data-category="dev">
+          <div class="project-img-wrapper">
+            <div
+              style="background: linear-gradient(135deg, #8B5CF6, #EC4899); height:100%; display:flex; justify-content:center; align-items:center; color:#FFF; font-size:3rem;">
+              <i class="fa-solid fa-gamepad"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="https://github.com/soniyaselinchithirai/PRODIGY_WD_03" target="_blank" class="overlay-link" aria-label="GitHub Repository"><i class="fa-brands fa-github"></i></a>
+              <a href="https://gridmaster01.netlify.app/" target="_blank" class="overlay-link" aria-label="Live Demo"><i class="fa-solid fa-link"></i></a>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">GridMaster</h3>
+            <p class="project-desc">A grid interactive multiplayer game featuring clean scoring logs, confetti victory
+              trigger animations, responsive tactile audio clicks, and AI mode.</p>
+            <div class="project-tags">
+              <span>Game Loop</span>
+              <span>Confetti.js</span>
+              <span>CSS Grid</span>
+            </div>
+            <div class="project-actions">
+              <a href="https://github.com/soniyaselinchithirai/PRODIGY_WD_03" target="_blank" class="project-btn"><i class="fa-brands fa-github"></i> GitHub</a>
+              <a href="https://gridmaster01.netlify.app/" target="_blank" class="project-btn"><i class="fa-solid fa-eye"></i> Live Demo</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Design Card 1: Spice Route -->
+        <div class="glass-card project-card" data-category="design">
+          <a href="spice_route.jpg" target="_blank" class="project-img-wrapper" style="display: block;">
+            <img src="spice_route.jpg" alt="Spice Route Logo">
+            <div class="project-overlay">
+              <span class="overlay-link"><i class="fa-solid fa-eye"></i></span>
+            </div>
+          </a>
+          <div class="project-info">
+            <h3 class="project-title">Spice Route Logo</h3>
+            <p class="project-desc">Minimalist, hot-pepper themed culinary logo combining bold warm palette tones,
+              custom curve text paths, and a clean vector emblem.</p>
+            <div class="project-tags">
+              <span>Graphic Design</span>
+              <span>Vector Illustration</span>
+              <span>Branding</span>
+            </div>
+            <div class="project-actions" style="display: flex; flex-direction: column; gap: 0.75rem;">
+              <span class="tag" style="text-align:center; width:100%;">Adobe Illustrator / Canva</span>
+              <a href="spice_route.jpg" target="_blank" class="project-btn" style="width:100%; justify-content:center;"><i class="fa-solid fa-eye"></i> View Design</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Design Card 2: The King -->
+        <div class="glass-card project-card" data-category="design">
+          <a href="the_king.jpg" target="_blank" class="project-img-wrapper" style="display: block;">
+            <img src="the_king.jpg" alt="The King Walks With Us Logo">
+            <div class="project-overlay">
+              <span class="overlay-link"><i class="fa-solid fa-eye"></i></span>
+            </div>
+          </a>
+          <div class="project-info">
+            <h3 class="project-title">The King Walks With Us</h3>
+            <p class="project-desc">A premium circular emblem layout featuring gold foil gradients on deep obsidian
+              backgrounds. High-contrast typography hierarchy.</p>
+            <div class="project-tags">
+              <span>Logo Design</span>
+              <span>Foil Gradients</span>
+              <span>Emblem Branding</span>
+            </div>
+            <div class="project-actions" style="display: flex; flex-direction: column; gap: 0.75rem;">
+              <span class="tag" style="text-align:center; width:100%;">Vector Design / Adobe Suite</span>
+              <a href="the_king.jpg" target="_blank" class="project-btn" style="width:100%; justify-content:center;"><i class="fa-solid fa-eye"></i> View Design</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Design Card 3: Coffee Stop -->
+        <div class="glass-card project-card" data-category="design">
+          <a href="coffee_stop.jpg" target="_blank" class="project-img-wrapper" style="display: block;">
+            <img src="coffee_stop.jpg" alt="Coffee Stop Poster">
+            <div class="project-overlay">
+              <span class="overlay-link"><i class="fa-solid fa-eye"></i></span>
+            </div>
+          </a>
+          <div class="project-info">
+            <h3 class="project-title">Coffee Stop Poster</h3>
+            <p class="project-desc">Warm-toned digital illustration template layout. Features a rustic mug design, leafy
+              botanical flourishes, and cozy hand-lettered styled headings.</p>
+            <div class="project-tags">
+              <span>Digital Poster</span>
+              <span>Flat Art</span>
+              <span>Typography</span>
+            </div>
+            <div class="project-actions" style="display: flex; flex-direction: column; gap: 0.75rem;">
+              <span class="tag" style="text-align:center; width:100%;">Graphic Illustration / Figma</span>
+              <a href="coffee_stop.jpg" target="_blank" class="project-btn" style="width:100%; justify-content:center;"><i class="fa-solid fa-eye"></i> View Design</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Design Card 4: Sweet Spot -->
+        <div class="glass-card project-card" data-category="design">
+          <a href="sweet_spot.jpg" target="_blank" class="project-img-wrapper" style="display: block;">
+            <img src="sweet_spot.jpg" alt="Sweet Spot Poster">
+            <div class="project-overlay">
+              <span class="overlay-link"><i class="fa-solid fa-eye"></i></span>
+            </div>
+          </a>
+          <div class="project-info">
+            <h3 class="project-title">Spot Simply Sweet</h3>
+            <p class="project-desc">Pastel candy-brand visual packaging model layout. Combines vector lollipop and
+              cupcake icons, deep chocolate accents, and bold pink backdrops.</p>
+            <div class="project-tags">
+              <span>Packaging Layout</span>
+              <span>Candy Branding</span>
+              <span>Vector Art</span>
+            </div>
+            <div class="project-actions" style="display: flex; flex-direction: column; gap: 0.75rem;">
+              <span class="tag" style="text-align:center; width:100%;">UI & Graphic Assets / Canva</span>
+              <a href="sweet_spot.jpg" target="_blank" class="project-btn" style="width:100%; justify-content:center;"><i class="fa-solid fa-eye"></i> View Design</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       5. ACHIEVEMENT & LEARNING JOURNEY
+       ========================================================================== -->
+  <section id="journey" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">Timeline</span>
+        <h2 class="section-title">Achievements & Learning Journey</h2>
+      </div>
+
+      <div class="learning-timeline-wrapper">
+        <!-- Milestone 1 -->
+        <div class="journey-card left reveal-left">
+          <span class="journey-marker"></span>
+          <div class="journey-badge">🌱</div>
+          <div class="glass-card journey-content">
+            <h3 class="journey-title">Started Learning Web Development</h3>
+            <p class="journey-text">Began my coding journey focusing on foundations of standard layouts. Acquired
+              extensive understanding of HTML tags, structural hierarchies, and vanilla CSS selectors.</p>
+          </div>
+        </div>
+
+        <!-- Milestone 2 -->
+        <div class="journey-card right reveal-right">
+          <span class="journey-marker"></span>
+          <div class="journey-badge">📚</div>
+          <div class="glass-card journey-content">
+            <h3 class="journey-title">Built First Website</h3>
+            <p class="journey-text">Designed and deployed static websites utilizing Flexbox/Grid structures, clean
+              spacing tokens, responsive layouts, and standard semantic elements.</p>
+          </div>
+        </div>
+
+        <!-- Milestone 3 -->
+        <div class="journey-card left reveal-left">
+          <span class="journey-marker"></span>
+          <div class="journey-badge">🚀</div>
+          <div class="glass-card journey-content">
+            <h3 class="journey-title">Completed Multiple Projects</h3>
+            <p class="journey-text">Built platforms such as the Organic Connect Web App, integrating user requirements,
+              custom form validation inputs, and database schemas.</p>
+          </div>
+        </div>
+
+        <!-- Milestone 4 -->
+        <div class="journey-card right reveal-right">
+          <span class="journey-marker"></span>
+          <div class="journey-badge">💻</div>
+          <div class="glass-card journey-content">
+            <h3 class="journey-title">Learned JavaScript</h3>
+            <p class="journey-text">Dived deep into ES6 Javascript. Mastered dynamic DOM manipulation actions, event
+              handling, network fetching APIs, and asynchronous programming logic.</p>
+          </div>
+        </div>
+
+        <!-- Milestone 5 -->
+        <div class="journey-card left reveal-left">
+          <span class="journey-marker"></span>
+          <div class="journey-badge">🏆</div>
+          <div class="glass-card journey-content">
+            <h3 class="journey-title">Developed Advanced Interactive Applications</h3>
+            <p class="journey-text">Designed interactive games and logic apps like Stopwatch Lap tracker, GridMaster,
+              and crop leaf disease AI classifiers utilizing high-fidelity UI visual components.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       6. SERVICES SECTION
+       ========================================================================== -->
+  <section id="services" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">What I offer</span>
+        <h2 class="section-title">Services</h2>
+      </div>
+
+      <div class="services-grid">
+        <!-- Service 1 -->
+        <div class="glass-card service-card reveal">
+          <div class="service-icon-wrapper">
+            <i class="fa-solid fa-compass-drafting"></i>
+          </div>
+          <h3 class="service-title">Web Design</h3>
+          <p class="service-desc">Creating stunning layouts using CSS glassmorphism, responsive visual grids, harmonized
+            colors, and interactive UI components tailored to product brands.</p>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="glass-card service-card reveal delay-100">
+          <div class="service-icon-wrapper">
+            <i class="fa-solid fa-code"></i>
+          </div>
+          <h3 class="service-title">Frontend Development</h3>
+          <p class="service-desc">Writing clean, accessible semantic HTML, responsive layout code in vanilla CSS, and
+            dynamic client-side scripting logic using ES6 vanilla JavaScript.</p>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="glass-card service-card reveal delay-200">
+          <div class="service-icon-wrapper">
+            <i class="fa-solid fa-mobile-screen-button"></i>
+          </div>
+          <h3 class="service-title">Responsive Website Development</h3>
+          <p class="service-desc">Ensuring website experiences look stunning across diverse viewports including high-res
+            desktop screens, tablets, and smart mobile screens.</p>
+        </div>
+
+        <!-- Service 4 -->
+        <div class="glass-card service-card reveal delay-300">
+          <div class="service-icon-wrapper">
+            <i class="fa-solid fa-wand-magic-sparkles"></i>
+          </div>
+          <h3 class="service-title">UI Improvements</h3>
+          <p class="service-desc">Refining design frameworks, standard spacing patterns, implementing scroll loading
+            micro-animations, and adding high-contrast dark/light options.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+  <!-- ==========================================================================
+       9. CONTACT SECTION
+       ========================================================================== -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle">Reach out</span>
+        <h2 class="section-title">Contact Me</h2>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal-left">
+          <h3 class="about-intro-title">Let's talk about your project!</h3>
+          <p class="contact-desc">
+            Whether you want to discuss a new software layout, UI/UX improvements, virtual internship opportunities, or
+            simply share some feedback, feel free to send me a message!
+          </p>
+
+          <div class="contact-details">
+            <!-- Email -->
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div class="contact-text">
+                <span class="contact-label">Email Me</span>
+                <span class="contact-value"><a href="mailto:chithiraisoniyaselin@gmail.com">chithiraisoniyaselin@gmail.com</a></span>
+              </div>
+            </div>
+
+            <!-- LinkedIn -->
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+              <div class="contact-text">
+                <span class="contact-label">LinkedIn</span>
+                <span class="contact-value"><a href="https://linkedin.com/in/chithirai-soniya-selin"
+                    target="_blank">linkedin.com/in/chithirai-soniya-selin</a></span>
+              </div>
+            </div>
+
+            <!-- Location -->
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+              <div class="contact-text">
+                <span class="contact-label">Location</span>
+                <span class="contact-value">Telangana, India</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form Section -->
+        <div class="reveal-right">
+          <form class="contact-form" id="contact-form">
+            <div class="form-group">
+              <input type="text" class="form-input" id="form-name" placeholder="Your Name" required>
+            </div>
+            <div class="form-group">
+              <input type="email" class="form-input" id="form-email" placeholder="Your Email" required>
+            </div>
+            <div class="form-group">
+              <input type="text" class="form-input" id="form-subject" placeholder="Subject" required>
+            </div>
+            <div class="form-group">
+              <textarea class="form-input" id="form-message" placeholder="Your Message" required></textarea>
+            </div>
+
+            <div class="form-buttons">
+              <button type="submit" class="btn btn-primary" id="form-submit">Send Message <i
+                  class="fa-solid fa-paper-plane"></i></button>
+              <a href="SONIYA_SELIN_CHITHIRAI_Resume.pdf" download="SONIYA_SELIN_CHITHIRAI_Resume.pdf" class="btn btn-secondary">Download Resume <i class="fa-solid fa-download"></i></a>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       10. FOOTER
+       ========================================================================== -->
+  <footer>
+    <div class="container footer-content">
+      <a href="#hero" class="footer-logo">Soniya.</a>
+
+      <div class="footer-socials">
+        <a href="https://github.com/soniyaselinchithirai" target="_blank" class="social-icon" aria-label="GitHub"><i
+            class="fa-brands fa-github"></i></a>
+        <a href="https://linkedin.com/in/chithirai-soniya-selin" target="_blank" class="social-icon" aria-label="LinkedIn"><i
+            class="fa-brands fa-linkedin-in"></i></a>
+        <a href="mailto:chithiraisoniyaselin@gmail.com" class="social-icon" aria-label="Email"><i
+            class="fa-solid fa-envelope"></i></a>
+      </div>
+
+      <p class="footer-copy">
+        &copy; 2026 Soniya Selin Chithirai. All Rights Reserved. Crafted with <i class="fa-solid fa-heart"
+          style="color: #EF4444;"></i> using HTML, CSS, and JS.
+      </p>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       SCROLL-TO-TOP BUTTON
+       ========================================================================== -->
+  <button class="scroll-top-btn" id="scroll-top" aria-label="Scroll to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Main JavaScript File -->
+  <script src="main.js"></script>
+</body>
+
+</html>
